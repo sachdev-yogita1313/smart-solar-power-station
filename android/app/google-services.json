@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839016863212",
+    "project_id": "solarproject-674b8",
+    "storage_bucket": "solarproject-674b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839016863212:android:8606e55bf6da1c69a85cc9",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_5vP-Uy_JwAB5L8lC_K54nrFYNUL08Ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
